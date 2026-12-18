@@ -1,0 +1,26 @@
+# Compiled output
+out/
+*.class
+app/
+
+# Packaged Windows runtime (upload via GitHub Releases instead)
+dist/
+
+# Local SQLite database files
+hospital.db
+hospital.db-shm
+hospital.db-wal
+
+# IDE & editor files
+.idea/
+*.iml
+.vscode/
+
+# Generated build/test logs & absolute path lists
+sources.txt
+compile_sources.txt
+test_results.txt
+
+# OS junk
+.DS_Store
+Thumbs.db
